@@ -1,7 +1,7 @@
 {
-  "generated": "2026-11-09T13:51:51+00:00",
-  "changed_count": 46,
-  "new_count": 43,
+  "generated": "2026-11-16T13:36:20+00:00",
+  "changed_count": 45,
+  "new_count": 37,
   "error_count": 7,
   "blocked_count": 98,
   "note": "Detection only — no legal content was modified. Changes must be reviewed and re-ingested via the pipelines (docs/PIPELINES.md).",
@@ -13,7 +13,7 @@
       "corpora": [
         "eu-reg"
       ],
-      "checked": "2026-11-09T13:51:51+00:00",
+      "checked": "2026-11-16T13:36:20+00:00",
       "baseline": "02019R1111-20190702",
       "status": "skipped",
       "changed": false,
@@ -27,7 +27,7 @@
       "corpora": [
         "eu-reg"
       ],
-      "checked": "2026-11-09T13:51:51+00:00",
+      "checked": "2026-11-16T13:36:20+00:00",
       "baseline": "02009R0004-20260716",
       "status": "skipped",
       "changed": false,
@@ -41,7 +41,7 @@
       "corpora": [
         "eu-reg"
       ],
-      "checked": "2026-11-09T13:51:51+00:00",
+      "checked": "2026-11-16T13:36:20+00:00",
       "baseline": "32010R1259",
       "status": "skipped",
       "changed": false,
@@ -55,7 +55,7 @@
       "corpora": [
         "eu-reg"
       ],
-      "checked": "2026-11-09T13:51:51+00:00",
+      "checked": "2026-11-16T13:36:20+00:00",
       "baseline": "02016R1103-20160708",
       "status": "skipped",
       "changed": false,
@@ -69,7 +69,7 @@
       "corpora": [
         "eu-reg"
       ],
-      "checked": "2026-11-09T13:51:51+00:00",
+      "checked": "2026-11-16T13:36:20+00:00",
       "baseline": "02016R1104-20160708",
       "status": "skipped",
       "changed": false,
@@ -83,7 +83,7 @@
       "corpora": [
         "eu-reg"
       ],
-      "checked": "2026-11-09T13:51:51+00:00",
+      "checked": "2026-11-16T13:36:20+00:00",
       "baseline": "02012R0650-20120705",
       "status": "skipped",
       "changed": false,
@@ -97,7 +97,7 @@
       "corpora": [
         "eu-reg"
       ],
-      "checked": "2026-11-09T13:51:51+00:00",
+      "checked": "2026-11-16T13:36:20+00:00",
       "baseline": "32016R1191",
       "status": "skipped",
       "changed": false,
@@ -111,7 +111,7 @@
       "corpora": [
         "eu-reg"
       ],
-      "checked": "2026-11-09T13:51:51+00:00",
+      "checked": "2026-11-16T13:36:20+00:00",
       "baseline": "02020R1784-20250501",
       "status": "skipped",
       "changed": false,
@@ -125,7 +125,7 @@
       "corpora": [
         "eu-reg"
       ],
-      "checked": "2026-11-09T13:51:51+00:00",
+      "checked": "2026-11-16T13:36:20+00:00",
       "baseline": "02020R1783-20201202",
       "status": "skipped",
       "changed": false,
@@ -139,7 +139,7 @@
       "corpora": [
         "eu-reg"
       ],
-      "checked": "2026-11-09T13:51:51+00:00",
+      "checked": "2026-11-16T13:36:20+00:00",
       "baseline": "02012R1215-20150226",
       "status": "skipped",
       "changed": false,
@@ -153,7 +153,7 @@
       "corpora": [
         "eu-reg"
       ],
-      "checked": "2026-11-09T13:51:51+00:00",
+      "checked": "2026-11-16T13:36:20+00:00",
       "baseline": "02004L0038-20110616",
       "status": "skipped",
       "changed": false,
@@ -167,7 +167,7 @@
       "corpora": [
         "eu-reg"
       ],
-      "checked": "2026-11-09T13:51:51+00:00",
+      "checked": "2026-11-16T13:36:20+00:00",
       "baseline": "32003L0086",
       "status": "skipped",
       "changed": false,
@@ -181,7 +181,7 @@
       "corpora": [
         "eu-reg"
       ],
-      "checked": "2026-11-09T13:51:51+00:00",
+      "checked": "2026-11-16T13:36:20+00:00",
       "baseline": null,
       "status": "skipped",
       "changed": false,
@@ -195,7 +195,7 @@
       "corpora": [
         "eu-reg"
       ],
-      "checked": "2026-11-09T13:51:51+00:00",
+      "checked": "2026-11-16T13:36:20+00:00",
       "baseline": null,
       "status": "skipped",
       "changed": false,
@@ -209,7 +209,7 @@
       "corpora": [
         "int-hcch"
       ],
-      "checked": "2026-11-09T13:51:51+00:00",
+      "checked": "2026-11-16T13:36:20+00:00",
       "baseline": "sha256:ec5d5f1e47608708ee92cb7dd4b10cc8e3b4249af8edbafcd50c949f79e287ca",
       "status": "unchanged",
       "changed": false,
@@ -231,7 +231,7 @@
       "corpora": [
         "int-hcch"
       ],
-      "checked": "2026-11-09T13:51:51+00:00",
+      "checked": "2026-11-16T13:36:20+00:00",
       "baseline": "sha256:e56cfd00b6bdab7654eb4e173e42288f8c250990b84abf3aa225bc42d517125b",
       "status": "unchanged",
       "changed": false,
@@ -253,7 +253,7 @@
       "corpora": [
         "int-hcch"
       ],
-      "checked": "2026-11-09T13:51:51+00:00",
+      "checked": "2026-11-16T13:36:20+00:00",
       "baseline": "sha256:fb872a96be1a78c6d221ac314ceda8bcf2472afb97605173a1814f375f838aba",
       "status": "unchanged",
       "changed": false,
@@ -275,7 +275,7 @@
       "corpora": [
         "int-hcch"
       ],
-      "checked": "2026-11-09T13:51:51+00:00",
+      "checked": "2026-11-16T13:36:20+00:00",
       "baseline": "sha256:a784e69cb0b4ad3bf2f7fbfac3460e4e5c61aeed33aeb934a86e5901ce407c20",
       "status": "unchanged",
       "changed": false,
@@ -297,7 +297,7 @@
       "corpora": [
         "int-hcch"
       ],
-      "checked": "2026-11-09T13:51:51+00:00",
+      "checked": "2026-11-16T13:36:20+00:00",
       "baseline": "sha256:a96549638e7886641b4ec77a2ff39b84fdbd3bee16cdfab108f64961cc469e4c",
       "status": "unchanged",
       "changed": false,
@@ -319,7 +319,7 @@
       "corpora": [
         "int-hcch"
       ],
-      "checked": "2026-11-09T13:51:51+00:00",
+      "checked": "2026-11-16T13:36:20+00:00",
       "baseline": "sha256:9699289ad7cefad0b10dafe9107f16b9a89c0a7097c54762ce48f392edd6bc80",
       "status": "unchanged",
       "changed": false,
@@ -341,7 +341,7 @@
       "corpora": [
         "int-hcch"
       ],
-      "checked": "2026-11-09T13:51:51+00:00",
+      "checked": "2026-11-16T13:36:20+00:00",
       "baseline": "sha256:6d1d32ab2ed1b8b38de603ef8094a3c57cdb1733fa8e37702caf641c184b3d31",
       "status": "unchanged",
       "changed": false,
@@ -363,7 +363,7 @@
       "corpora": [
         "int-hcch"
       ],
-      "checked": "2026-11-09T13:51:51+00:00",
+      "checked": "2026-11-16T13:36:20+00:00",
       "baseline": "sha256:6a638ceeb02e779dc3ec73ef783bcdaee02ac3a0bee2008e957caa1915135e0d",
       "status": "unchanged",
       "changed": false,
@@ -385,7 +385,7 @@
       "corpora": [
         "int-hcch"
       ],
-      "checked": "2026-11-09T13:51:51+00:00",
+      "checked": "2026-11-16T13:36:20+00:00",
       "baseline": "sha256:bc1671853bae8f36ee71c6129235b8168fc62c3fd284048e4b117a86428a6bfb",
       "status": "unchanged",
       "changed": false,
@@ -407,7 +407,7 @@
       "corpora": [
         "int-hcch"
       ],
-      "checked": "2026-11-09T13:51:51+00:00",
+      "checked": "2026-11-16T13:36:20+00:00",
       "baseline": "sha256:367e018a732c7d83652f71129461b17240a956fd51138ced22b22319aa846265",
       "status": "unchanged",
       "changed": false,
@@ -429,7 +429,7 @@
       "corpora": [
         "int-hcch"
       ],
-      "checked": "2026-11-09T13:51:51+00:00",
+      "checked": "2026-11-16T13:36:20+00:00",
       "baseline": "sha256:c5c5903d413674ebd2e8811a50b5bb8f9e93b571b19ef9803a361374988b2d2f",
       "status": "unchanged",
       "changed": false,
@@ -451,7 +451,7 @@
       "corpora": [
         "int-hcch"
       ],
-      "checked": "2026-11-09T13:51:51+00:00",
+      "checked": "2026-11-16T13:36:20+00:00",
       "baseline": "sha256:56a43730eb2acbab1232bee579a89922ac7e7556be47099f21dd1d544e3a24ba",
       "status": "unchanged",
       "changed": false,
@@ -473,7 +473,7 @@
       "corpora": [
         "int-hcch"
       ],
-      "checked": "2026-11-09T13:51:51+00:00",
+      "checked": "2026-11-16T13:36:20+00:00",
       "baseline": "sha256:8e672c8f8007a92211e08349c4769dbf32b97d4f9b7abbb501b8c99b9accb4c2",
       "status": "unchanged",
       "changed": false,
@@ -495,7 +495,7 @@
       "corpora": [
         "int-hcch"
       ],
-      "checked": "2026-11-09T13:51:51+00:00",
+      "checked": "2026-11-16T13:36:20+00:00",
       "baseline": "sha256:9bd8128b0894a5354d3ac93a5de6ba98fd9dd5111b9b202606141158ae1661ad",
       "status": "unchanged",
       "changed": false,
@@ -517,7 +517,7 @@
       "corpora": [
         "int-hcch"
       ],
-      "checked": "2026-11-09T13:51:51+00:00",
+      "checked": "2026-11-16T13:36:20+00:00",
       "baseline": "sha256:6910667f7b03f9cbb188b73a753f3010c3d2bab48a9f2267ca2bfc0ffa1c48a9",
       "status": "unchanged",
       "changed": false,
@@ -539,7 +539,7 @@
       "corpora": [
         "int-hcch"
       ],
-      "checked": "2026-11-09T13:51:51+00:00",
+      "checked": "2026-11-16T13:36:20+00:00",
       "baseline": "sha256:e1204708de44fbd48c82354d31dfc90f19443b0e418b12226c87b1d86804159e",
       "status": "unchanged",
       "changed": false,
@@ -561,7 +561,7 @@
       "corpora": [
         "int-hcch"
       ],
-      "checked": "2026-11-09T13:51:51+00:00",
+      "checked": "2026-11-16T13:36:20+00:00",
       "baseline": "sha256:3cdd312b92d6cbfecb8c6ed1347ec5bb6da9f550ed08cc56791489ba728143af",
       "status": "unchanged",
       "changed": false,
@@ -583,7 +583,7 @@
       "corpora": [
         "int-hcch"
       ],
-      "checked": "2026-11-09T13:51:51+00:00",
+      "checked": "2026-11-16T13:36:20+00:00",
       "baseline": "sha256:3c0c2e55f74bf3abe8f3fac81bdfc411b2538c6dad3f8444ea3d24ec54af3cf6",
       "status": "unchanged",
       "changed": false,
@@ -605,7 +605,7 @@
       "corpora": [
         "int-hcch"
       ],
-      "checked": "2026-11-09T13:51:51+00:00",
+      "checked": "2026-11-16T13:36:20+00:00",
       "baseline": "sha256:b319bbf2d0a6c0986c56c064e65dde25e9bf4ef70df0d9285a2909bcfda91c0d",
       "status": "unchanged",
       "changed": false,
@@ -627,7 +627,7 @@
       "corpora": [
         "int-hcch"
       ],
-      "checked": "2026-11-09T13:51:51+00:00",
+      "checked": "2026-11-16T13:36:20+00:00",
       "baseline": "sha256:b27208da57cd3c946899729d02830f21e6629872cd7dc11d5c9da8938644126a",
       "status": "unchanged",
       "changed": false,
@@ -649,7 +649,7 @@
       "corpora": [
         "int-hcch"
       ],
-      "checked": "2026-11-09T13:51:51+00:00",
+      "checked": "2026-11-16T13:36:20+00:00",
       "baseline": "sha256:67bf7291fcd5ead3bfb16ddff3fc8ea8ccefa3e7dbb67d366f18c9c04c5017ff",
       "status": "unchanged",
       "changed": false,
@@ -671,17 +671,17 @@
       "corpora": [
         "int-un"
       ],
-      "checked": "2026-11-09T13:51:51+00:00",
-      "baseline": "sha256:c978f8d432d6bee6a48b2b0dfbd8757e300fed85cdc19caa9c49e3c99fe5a9c7",
+      "checked": "2026-11-16T13:36:20+00:00",
+      "baseline": "sha256:b2e451bc95e0dd2b0421a1e15859b83d86d7cc3581aba4b210c0699dd268d443",
       "status": "changed",
       "changed": true,
       "baseline_from": "previous-report",
-      "observed": "sha256:b2e451bc95e0dd2b0421a1e15859b83d86d7cc3581aba4b210c0699dd268d443",
+      "observed": "sha256:75a5c66c403c5f6bc3765b3ab33fba90c1dcea77e43c1837e5a7c011bcdef3cc",
       "http": {
         "status": 200,
         "etag": null,
-        "last_modified": "Mon, 09 Nov 2026 10:34:59 GMT",
-        "hash": "sha256:b2e451bc95e0dd2b0421a1e15859b83d86d7cc3581aba4b210c0699dd268d443",
+        "last_modified": "Mon, 16 Nov 2026 11:43:23 GMT",
+        "hash": "sha256:75a5c66c403c5f6bc3765b3ab33fba90c1dcea77e43c1837e5a7c011bcdef3cc",
         "length": 181168
       },
       "affected_norms": [],
@@ -694,17 +694,17 @@
       "corpora": [
         "int-un"
       ],
-      "checked": "2026-11-09T13:51:51+00:00",
-      "baseline": "sha256:7298240844b254eda1d21d9697e8d09985a350bf2e27d84a2c4ab9a0aa3dcd29",
+      "checked": "2026-11-16T13:36:20+00:00",
+      "baseline": "sha256:fc832e6ff8fa164aefbb76487d88236fbbc3a8952d7cf556ae56a6d800e088b7",
       "status": "changed",
       "changed": true,
       "baseline_from": "previous-report",
-      "observed": "sha256:fc832e6ff8fa164aefbb76487d88236fbbc3a8952d7cf556ae56a6d800e088b7",
+      "observed": "sha256:79924f16b5fe36c759c60203df2b0b4ec416110b08773c6fc443de16cf2307ac",
       "http": {
         "status": 200,
         "etag": null,
-        "last_modified": "Mon, 09 Nov 2026 13:52:10 GMT",
-        "hash": "sha256:fc832e6ff8fa164aefbb76487d88236fbbc3a8952d7cf556ae56a6d800e088b7",
+        "last_modified": "Mon, 16 Nov 2026 11:01:17 GMT",
+        "hash": "sha256:79924f16b5fe36c759c60203df2b0b4ec416110b08773c6fc443de16cf2307ac",
         "length": 197803
       },
       "affected_norms": [],
@@ -717,17 +717,17 @@
       "corpora": [
         "int-un"
       ],
-      "checked": "2026-11-09T13:51:51+00:00",
-      "baseline": "sha256:9afcd79ba80f7a88b9bd55303a893abada4ac5ae6970a10bfa2799d387af0b2b",
+      "checked": "2026-11-16T13:36:20+00:00",
+      "baseline": "sha256:1a255acc7b5457cf661fab16d3c1d44c5d051dc99be96a8b3ede34802b81b6b1",
       "status": "changed",
       "changed": true,
       "baseline_from": "previous-report",
-      "observed": "sha256:1a255acc7b5457cf661fab16d3c1d44c5d051dc99be96a8b3ede34802b81b6b1",
+      "observed": "sha256:f17d54c33699e16f712fc47d8fb6149c37db0e8f06943d44a7f809a04ac044b5",
       "http": {
         "status": 200,
         "etag": null,
-        "last_modified": "Mon, 09 Nov 2026 13:25:00 GMT",
-        "hash": "sha256:1a255acc7b5457cf661fab16d3c1d44c5d051dc99be96a8b3ede34802b81b6b1",
+        "last_modified": "Mon, 16 Nov 2026 09:39:36 GMT",
+        "hash": "sha256:f17d54c33699e16f712fc47d8fb6149c37db0e8f06943d44a7f809a04ac044b5",
         "length": 51341
       },
       "affected_norms": [],
@@ -740,17 +740,17 @@
       "corpora": [
         "int-un"
       ],
-      "checked": "2026-11-09T13:51:51+00:00",
-      "baseline": "sha256:df42083a3d8a0ea0a70166d5fc2bd2ebdeacbf414dd2f0e7edf900af3e5b5ef5",
+      "checked": "2026-11-16T13:36:20+00:00",
+      "baseline": "sha256:8bcfcb6a369644a4d30dbb0e1406eb577cc3a6afd49d724605204fa84a6749ba",
       "status": "changed",
       "changed": true,
       "baseline_from": "previous-report",
-      "observed": "sha256:8bcfcb6a369644a4d30dbb0e1406eb577cc3a6afd49d724605204fa84a6749ba",
+      "observed": "sha256:94c0caa9e8caabf1628a7e72c0ee233980e8f5e427a8b85fcce9b1d569f42882",
       "http": {
         "status": 200,
         "etag": null,
-        "last_modified": "Mon, 09 Nov 2026 13:52:11 GMT",
-        "hash": "sha256:8bcfcb6a369644a4d30dbb0e1406eb577cc3a6afd49d724605204fa84a6749ba",
+        "last_modified": "Mon, 16 Nov 2026 11:00:16 GMT",
+        "hash": "sha256:94c0caa9e8caabf1628a7e72c0ee233980e8f5e427a8b85fcce9b1d569f42882",
         "length": 13987
       },
       "affected_norms": [],
@@ -763,17 +763,17 @@
       "corpora": [
         "int-un"
       ],
-      "checked": "2026-11-09T13:51:51+00:00",
-      "baseline": "sha256:4af421718317f143a37d755f7c61be97a1ea3f9d0591d5ebeebf8e45c5350009",
+      "checked": "2026-11-16T13:36:20+00:00",
+      "baseline": "sha256:d8853c3e73a5d6814a924318564ebbe775ba99ac05e31af19b821c5dddee0393",
       "status": "changed",
       "changed": true,
       "baseline_from": "previous-report",
-      "observed": "sha256:d8853c3e73a5d6814a924318564ebbe775ba99ac05e31af19b821c5dddee0393",
+      "observed": "sha256:ca0f9e81b9186f294ac1470504b2c231b9b551f0b90acdcc7da1570720d46820",
       "http": {
         "status": 200,
         "etag": null,
-        "last_modified": "Mon, 09 Nov 2026 10:23:00 GMT",
-        "hash": "sha256:d8853c3e73a5d6814a924318564ebbe775ba99ac05e31af19b821c5dddee0393",
+        "last_modified": "Mon, 16 Nov 2026 11:12:08 GMT",
+        "hash": "sha256:ca0f9e81b9186f294ac1470504b2c231b9b551f0b90acdcc7da1570720d46820",
         "length": 996177
       },
       "affected_norms": [],
@@ -786,17 +786,17 @@
       "corpora": [
         "int-un"
       ],
-      "checked": "2026-11-09T13:51:51+00:00",
-      "baseline": "sha256:a52a376c953985fdeefe054daea14d33c8081ddfed66333d2f9dd7c850b5ab68",
+      "checked": "2026-11-16T13:36:20+00:00",
+      "baseline": "sha256:0273a10f90e56cd7e6706a880d0b75ecad11d2f8c2a88c6dcf543622b0b5bf85",
       "status": "changed",
       "changed": true,
       "baseline_from": "previous-report",
-      "observed": "sha256:0273a10f90e56cd7e6706a880d0b75ecad11d2f8c2a88c6dcf543622b0b5bf85",
+      "observed": "sha256:a3da94d875ced4d7dca924f58cef3c72ec7fa700671fe22131ed5e24d24ae442",
       "http": {
         "status": 200,
         "etag": null,
-        "last_modified": "Mon, 09 Nov 2026 12:07:58 GMT",
-        "hash": "sha256:0273a10f90e56cd7e6706a880d0b75ecad11d2f8c2a88c6dcf543622b0b5bf85",
+        "last_modified": "Mon, 16 Nov 2026 11:12:18 GMT",
+        "hash": "sha256:a3da94d875ced4d7dca924f58cef3c72ec7fa700671fe22131ed5e24d24ae442",
         "length": 173124
       },
       "affected_norms": [],
@@ -809,17 +809,17 @@
       "corpora": [
         "int-un"
       ],
-      "checked": "2026-11-09T13:51:51+00:00",
-      "baseline": "sha256:84feceb299ef295b4ebcddf5df2dee832049da29a7187a9a65d4427cba7a8734",
+      "checked": "2026-11-16T13:36:20+00:00",
+      "baseline": "sha256:5bb95b908aa0c2352af1682b730b7dca051e0ea47e5f990133210c62ccf0b306",
       "status": "changed",
       "changed": true,
       "baseline_from": "previous-report",
-      "observed": "sha256:5bb95b908aa0c2352af1682b730b7dca051e0ea47e5f990133210c62ccf0b306",
+      "observed": "sha256:570754f3958bc1868812c9e331e6a1e56af2ba66dd76ea095cbebd0ec1a7ff0e",
       "http": {
         "status": 200,
         "etag": null,
-        "last_modified": "Mon, 09 Nov 2026 12:43:13 GMT",
-        "hash": "sha256:5bb95b908aa0c2352af1682b730b7dca051e0ea47e5f990133210c62ccf0b306",
+        "last_modified": "Mon, 16 Nov 2026 10:51:25 GMT",
+        "hash": "sha256:570754f3958bc1868812c9e331e6a1e56af2ba66dd76ea095cbebd0ec1a7ff0e",
         "length": 460679
       },
       "affected_norms": [],
@@ -832,17 +832,17 @@
       "corpora": [
         "int-un"
       ],
-      "checked": "2026-11-09T13:51:51+00:00",
-      "baseline": "sha256:05e8c9fc65f66e09fc3f8e1189d6bfbb22ea0e633721204b8ee860a68b474925",
+      "checked": "2026-11-16T13:36:20+00:00",
+      "baseline": "sha256:7571596e213c81713cf4d00610b561a80e9d6b68aa79d40f70b11aade41def5f",
       "status": "changed",
       "changed": true,
       "baseline_from": "previous-report",
-      "observed": "sha256:7571596e213c81713cf4d00610b561a80e9d6b68aa79d40f70b11aade41def5f",
+      "observed": "sha256:814759eac5df039eca0ec49ecd3006683f4f929dabb86dec25454af11c449883",
       "http": {
         "status": 200,
         "etag": null,
-        "last_modified": "Mon, 09 Nov 2026 10:35:37 GMT",
-        "hash": "sha256:7571596e213c81713cf4d00610b561a80e9d6b68aa79d40f70b11aade41def5f",
+        "last_modified": "Mon, 16 Nov 2026 13:36:35 GMT",
+        "hash": "sha256:814759eac5df039eca0ec49ecd3006683f4f929dabb86dec25454af11c449883",
         "length": 199081
       },
       "affected_norms": [],
@@ -855,17 +855,17 @@
       "corpora": [
         "int-un"
       ],
-      "checked": "2026-11-09T13:51:51+00:00",
-      "baseline": "sha256:dd1b4b810d6662196ac52a02f6652ba82318caf4fc508671294b047e02a81214",
+      "checked": "2026-11-16T13:36:20+00:00",
+      "baseline": "sha256:dd1e675118d47619ba3ec22bc10b32585d41d86c9d8b73d00f5ae3636c7afcdc",
       "status": "changed",
       "changed": true,
       "baseline_from": "previous-report",
-      "observed": "sha256:dd1e675118d47619ba3ec22bc10b32585d41d86c9d8b73d00f5ae3636c7afcdc",
+      "observed": "sha256:6fcb0805e934bc16f3ebefa4830fc26f6716cc3498979cc956d927618dce8500",
       "http": {
         "status": 200,
         "etag": null,
-        "last_modified": "Mon, 09 Nov 2026 13:52:12 GMT",
-        "hash": "sha256:dd1e675118d47619ba3ec22bc10b32585d41d86c9d8b73d00f5ae3636c7afcdc",
+        "last_modified": "Mon, 16 Nov 2026 13:36:36 GMT",
+        "hash": "sha256:6fcb0805e934bc16f3ebefa4830fc26f6716cc3498979cc956d927618dce8500",
         "length": 19441
       },
       "affected_norms": [],
@@ -878,17 +878,17 @@
       "corpora": [
         "int-un"
       ],
-      "checked": "2026-11-09T13:51:51+00:00",
-      "baseline": "sha256:0ee06792a70cb31dcbe28777e276a73e397051308f077c967dc67b69bb59179a",
+      "checked": "2026-11-16T13:36:20+00:00",
+      "baseline": "sha256:8a4061e4ad28e636e385018a6db27f3d4fba18e70305e5ac399214a693bd7f14",
       "status": "changed",
       "changed": true,
       "baseline_from": "previous-report",
-      "observed": "sha256:8a4061e4ad28e636e385018a6db27f3d4fba18e70305e5ac399214a693bd7f14",
+      "observed": "sha256:8f12e6662ed5f771b0c68ab82a2444edefe638f7b63ab0665a9dcc591a1e87e7",
       "http": {
         "status": 200,
         "etag": null,
-        "last_modified": "Mon, 09 Nov 2026 10:58:39 GMT",
-        "hash": "sha256:8a4061e4ad28e636e385018a6db27f3d4fba18e70305e5ac399214a693bd7f14",
+        "last_modified": "Mon, 16 Nov 2026 12:54:34 GMT",
+        "hash": "sha256:8f12e6662ed5f771b0c68ab82a2444edefe638f7b63ab0665a9dcc591a1e87e7",
         "length": 53131
       },
       "affected_norms": [],
@@ -901,7 +901,7 @@
       "corpora": [
         "int-coe"
       ],
-      "checked": "2026-11-09T13:51:51+00:00",
+      "checked": "2026-11-16T13:36:20+00:00",
       "baseline": null,
       "status": "blocked",
       "changed": false,
@@ -916,7 +916,7 @@
       "corpora": [
         "int-ciec"
       ],
-      "checked": "2026-11-09T13:51:51+00:00",
+      "checked": "2026-11-16T13:36:20+00:00",
       "baseline": null,
       "status": "error",
       "changed": false,
@@ -932,7 +932,7 @@
         "int-bilateral",
         "int-hcch"
       ],
-      "checked": "2026-11-09T13:51:51+00:00",
+      "checked": "2026-11-16T13:36:20+00:00",
       "baseline": null,
       "status": "blocked",
       "changed": false,
@@ -947,10 +947,10 @@
       "corpora": [
         "int-bilateral"
       ],
-      "checked": "2026-11-09T13:51:51+00:00",
-      "baseline": "sha256:bc11a2bcab67927a6ebc844b1d40685315292a970c814bf4490dccb2b6f03a9f",
-      "status": "changed",
-      "changed": true,
+      "checked": "2026-11-16T13:36:20+00:00",
+      "baseline": "sha256:e07d54c102b25432b9833ceee8276ecff56e26a868473b19d08c6a94bdb914c5",
+      "status": "unchanged",
+      "changed": false,
       "baseline_from": "previous-report",
       "observed": "sha256:e07d54c102b25432b9833ceee8276ecff56e26a868473b19d08c6a94bdb914c5",
       "http": {
@@ -960,8 +960,7 @@
         "hash": "sha256:e07d54c102b25432b9833ceee8276ecff56e26a868473b19d08c6a94bdb914c5",
         "length": 48252
       },
-      "affected_norms": [],
-      "new_since_last_check": true
+      "new_since_last_check": false
     },
     {
       "id": "cellar-cjeu",
@@ -970,7 +969,7 @@
       "corpora": [
         "eu-cjeu"
       ],
-      "checked": "2026-11-09T13:51:51+00:00",
+      "checked": "2026-11-16T13:36:20+00:00",
       "baseline": "17932a1028f24a21",
       "status": "skipped",
       "changed": false,
@@ -984,7 +983,7 @@
       "corpora": [
         "coe-ecthr"
       ],
-      "checked": "2026-11-09T13:51:51+00:00",
+      "checked": "2026-11-16T13:36:20+00:00",
       "baseline": "979bd3cd81fa28bc",
       "status": "skipped",
       "changed": false,
@@ -998,7 +997,7 @@
       "corpora": [
         "mo-rules"
       ],
-      "checked": "2026-11-09T13:51:51+00:00",
+      "checked": "2026-11-16T13:36:20+00:00",
       "baseline": null,
       "status": "blocked",
       "changed": false,
@@ -1013,7 +1012,7 @@
       "corpora": [
         "mo-rules"
       ],
-      "checked": "2026-11-09T13:51:51+00:00",
+      "checked": "2026-11-16T13:36:20+00:00",
       "baseline": null,
       "status": "blocked",
       "changed": false,
@@ -1028,7 +1027,7 @@
       "corpora": [
         "mo-rules"
       ],
-      "checked": "2026-11-09T13:51:51+00:00",
+      "checked": "2026-11-16T13:36:20+00:00",
       "baseline": null,
       "status": "blocked",
       "changed": false,
@@ -1043,7 +1042,7 @@
       "corpora": [
         "mo-rules"
       ],
-      "checked": "2026-11-09T13:51:51+00:00",
+      "checked": "2026-11-16T13:36:20+00:00",
       "baseline": null,
       "status": "blocked",
       "changed": false,
@@ -1058,7 +1057,7 @@
       "corpora": [
         "mo-rules"
       ],
-      "checked": "2026-11-09T13:51:51+00:00",
+      "checked": "2026-11-16T13:36:20+00:00",
       "baseline": null,
       "status": "blocked",
       "changed": false,
@@ -1073,7 +1072,7 @@
       "corpora": [
         "mo-rules"
       ],
-      "checked": "2026-11-09T13:51:51+00:00",
+      "checked": "2026-11-16T13:36:20+00:00",
       "baseline": null,
       "status": "blocked",
       "changed": false,
@@ -1088,7 +1087,7 @@
       "corpora": [
         "mo-rules"
       ],
-      "checked": "2026-11-09T13:51:51+00:00",
+      "checked": "2026-11-16T13:36:20+00:00",
       "baseline": null,
       "status": "blocked",
       "changed": false,
@@ -1103,7 +1102,7 @@
       "corpora": [
         "mo-rules"
       ],
-      "checked": "2026-11-09T13:51:51+00:00",
+      "checked": "2026-11-16T13:36:20+00:00",
       "baseline": null,
       "status": "blocked",
       "changed": false,
@@ -1118,7 +1117,7 @@
       "corpora": [
         "mo-rules"
       ],
-      "checked": "2026-11-09T13:51:51+00:00",
+      "checked": "2026-11-16T13:36:20+00:00",
       "baseline": null,
       "status": "blocked",
       "changed": false,
@@ -1133,7 +1132,7 @@
       "corpora": [
         "mo-rules"
       ],
-      "checked": "2026-11-09T13:51:51+00:00",
+      "checked": "2026-11-16T13:36:20+00:00",
       "baseline": null,
       "status": "blocked",
       "changed": false,
@@ -1148,7 +1147,7 @@
       "corpora": [
         "mo-rules"
       ],
-      "checked": "2026-11-09T13:51:51+00:00",
+      "checked": "2026-11-16T13:36:20+00:00",
       "baseline": null,
       "status": "blocked",
       "changed": false,
@@ -1163,7 +1162,7 @@
       "corpora": [
         "mo-rules"
       ],
-      "checked": "2026-11-09T13:51:51+00:00",
+      "checked": "2026-11-16T13:36:20+00:00",
       "baseline": null,
       "status": "blocked",
       "changed": false,
@@ -1178,7 +1177,7 @@
       "corpora": [
         "mo-rules"
       ],
-      "checked": "2026-11-09T13:51:51+00:00",
+      "checked": "2026-11-16T13:36:20+00:00",
       "baseline": null,
       "status": "blocked",
       "changed": false,
@@ -1193,7 +1192,7 @@
       "corpora": [
         "mo-rules"
       ],
-      "checked": "2026-11-09T13:51:51+00:00",
+      "checked": "2026-11-16T13:36:20+00:00",
       "baseline": null,
       "status": "blocked",
       "changed": false,
@@ -1208,7 +1207,7 @@
       "corpora": [
         "mo-rules"
       ],
-      "checked": "2026-11-09T13:51:51+00:00",
+      "checked": "2026-11-16T13:36:20+00:00",
       "baseline": null,
       "status": "blocked",
       "changed": false,
@@ -1223,7 +1222,7 @@
       "corpora": [
         "mo-rules"
       ],
-      "checked": "2026-11-09T13:51:51+00:00",
+      "checked": "2026-11-16T13:36:20+00:00",
       "baseline": null,
       "status": "blocked",
       "changed": false,
@@ -1238,7 +1237,7 @@
       "corpora": [
         "mo-rules"
       ],
-      "checked": "2026-11-09T13:51:51+00:00",
+      "checked": "2026-11-16T13:36:20+00:00",
       "baseline": null,
       "status": "blocked",
       "changed": false,
@@ -1253,7 +1252,7 @@
       "corpora": [
         "mo-rules"
       ],
-      "checked": "2026-11-09T13:51:51+00:00",
+      "checked": "2026-11-16T13:36:20+00:00",
       "baseline": null,
       "status": "blocked",
       "changed": false,
@@ -1268,7 +1267,7 @@
       "corpora": [
         "mo-rules"
       ],
-      "checked": "2026-11-09T13:51:51+00:00",
+      "checked": "2026-11-16T13:36:20+00:00",
       "baseline": null,
       "status": "blocked",
       "changed": false,
@@ -1283,7 +1282,7 @@
       "corpora": [
         "mo-rules"
       ],
-      "checked": "2026-11-09T13:51:51+00:00",
+      "checked": "2026-11-16T13:36:20+00:00",
       "baseline": null,
       "status": "blocked",
       "changed": false,
@@ -1298,7 +1297,7 @@
       "corpora": [
         "mo-rules"
       ],
-      "checked": "2026-11-09T13:51:51+00:00",
+      "checked": "2026-11-16T13:36:20+00:00",
       "baseline": null,
       "status": "blocked",
       "changed": false,
@@ -1313,7 +1312,7 @@
       "corpora": [
         "mo-rules"
       ],
-      "checked": "2026-11-09T13:51:51+00:00",
+      "checked": "2026-11-16T13:36:20+00:00",
       "baseline": null,
       "status": "blocked",
       "changed": false,
@@ -1328,7 +1327,7 @@
       "corpora": [
         "mo-rules"
       ],
-      "checked": "2026-11-09T13:51:51+00:00",
+      "checked": "2026-11-16T13:36:20+00:00",
       "baseline": null,
       "status": "blocked",
       "changed": false,
@@ -1343,7 +1342,7 @@
       "corpora": [
         "mo-rules"
       ],
-      "checked": "2026-11-09T13:51:51+00:00",
+      "checked": "2026-11-16T13:36:20+00:00",
       "baseline": null,
       "status": "blocked",
       "changed": false,
@@ -1358,7 +1357,7 @@
       "corpora": [
         "mo-rules"
       ],
-      "checked": "2026-11-09T13:51:51+00:00",
+      "checked": "2026-11-16T13:36:20+00:00",
       "baseline": null,
       "status": "blocked",
       "changed": false,
@@ -1373,7 +1372,7 @@
       "corpora": [
         "mo-rules"
       ],
-      "checked": "2026-11-09T13:51:51+00:00",
+      "checked": "2026-11-16T13:36:20+00:00",
       "baseline": null,
       "status": "blocked",
       "changed": false,
@@ -1388,7 +1387,7 @@
       "corpora": [
         "mo-rules"
       ],
-      "checked": "2026-11-09T13:51:51+00:00",
+      "checked": "2026-11-16T13:36:20+00:00",
       "baseline": null,
       "status": "blocked",
       "changed": false,
@@ -1403,7 +1402,7 @@
       "corpora": [
         "mo-rules"
       ],
-      "checked": "2026-11-09T13:51:51+00:00",
+      "checked": "2026-11-16T13:36:20+00:00",
       "baseline": null,
       "status": "blocked",
       "changed": false,
@@ -1418,7 +1417,7 @@
       "corpora": [
         "mo-rules"
       ],
-      "checked": "2026-11-09T13:51:51+00:00",
+      "checked": "2026-11-16T13:36:20+00:00",
       "baseline": null,
       "status": "blocked",
       "changed": false,
@@ -1433,7 +1432,7 @@
       "corpora": [
         "mo-rules"
       ],
-      "checked": "2026-11-09T13:51:51+00:00",
+      "checked": "2026-11-16T13:36:20+00:00",
       "baseline": null,
       "status": "blocked",
       "changed": false,
@@ -1448,7 +1447,7 @@
       "corpora": [
         "mo-rules"
       ],
-      "checked": "2026-11-09T13:51:51+00:00",
+      "checked": "2026-11-16T13:36:20+00:00",
       "baseline": null,
       "status": "blocked",
       "changed": false,
@@ -1463,7 +1462,7 @@
       "corpora": [
         "mo-rules"
       ],
-      "checked": "2026-11-09T13:51:51+00:00",
+      "checked": "2026-11-16T13:36:20+00:00",
       "baseline": null,
       "status": "blocked",
       "changed": false,
@@ -1478,7 +1477,7 @@
       "corpora": [
         "mo-rules"
       ],
-      "checked": "2026-11-09T13:51:51+00:00",
+      "checked": "2026-11-16T13:36:20+00:00",
       "baseline": null,
       "status": "blocked",
       "changed": false,
@@ -1493,7 +1492,7 @@
       "corpora": [
         "mo-rules"
       ],
-      "checked": "2026-11-09T13:51:51+00:00",
+      "checked": "2026-11-16T13:36:20+00:00",
       "baseline": null,
       "status": "blocked",
       "changed": false,
@@ -1508,7 +1507,7 @@
       "corpora": [
         "mo-rules"
       ],
-      "checked": "2026-11-09T13:51:51+00:00",
+      "checked": "2026-11-16T13:36:20+00:00",
       "baseline": null,
       "status": "blocked",
       "changed": false,
@@ -1523,7 +1522,7 @@
       "corpora": [
         "mo-rules"
       ],
-      "checked": "2026-11-09T13:51:51+00:00",
+      "checked": "2026-11-16T13:36:20+00:00",
       "baseline": null,
       "status": "blocked",
       "changed": false,
@@ -1538,7 +1537,7 @@
       "corpora": [
         "mo-rules"
       ],
-      "checked": "2026-11-09T13:51:51+00:00",
+      "checked": "2026-11-16T13:36:20+00:00",
       "baseline": null,
       "status": "blocked",
       "changed": false,
@@ -1553,7 +1552,7 @@
       "corpora": [
         "mo-rules"
       ],
-      "checked": "2026-11-09T13:51:51+00:00",
+      "checked": "2026-11-16T13:36:20+00:00",
       "baseline": null,
       "status": "blocked",
       "changed": false,
@@ -1568,7 +1567,7 @@
       "corpora": [
         "mo-rules"
       ],
-      "checked": "2026-11-09T13:51:51+00:00",
+      "checked": "2026-11-16T13:36:20+00:00",
       "baseline": null,
       "status": "blocked",
       "changed": false,
@@ -1583,7 +1582,7 @@
       "corpora": [
         "mo-rules"
       ],
-      "checked": "2026-11-09T13:51:51+00:00",
+      "checked": "2026-11-16T13:36:20+00:00",
       "baseline": null,
       "status": "blocked",
       "changed": false,
@@ -1598,7 +1597,7 @@
       "corpora": [
         "mo-rules"
       ],
-      "checked": "2026-11-09T13:51:51+00:00",
+      "checked": "2026-11-16T13:36:20+00:00",
       "baseline": null,
       "status": "blocked",
       "changed": false,
@@ -1613,7 +1612,7 @@
       "corpora": [
         "mo-rules"
       ],
-      "checked": "2026-11-09T13:51:51+00:00",
+      "checked": "2026-11-16T13:36:20+00:00",
       "baseline": null,
       "status": "blocked",
       "changed": false,
@@ -1628,7 +1627,7 @@
       "corpora": [
         "mo-rules"
       ],
-      "checked": "2026-11-09T13:51:51+00:00",
+      "checked": "2026-11-16T13:36:20+00:00",
       "baseline": null,
       "status": "blocked",
       "changed": false,
@@ -1643,7 +1642,7 @@
       "corpora": [
         "mo-rules"
       ],
-      "checked": "2026-11-09T13:51:51+00:00",
+      "checked": "2026-11-16T13:36:20+00:00",
       "baseline": null,
       "status": "blocked",
       "changed": false,
@@ -1658,7 +1657,7 @@
       "corpora": [
         "mo-rules"
       ],
-      "checked": "2026-11-09T13:51:51+00:00",
+      "checked": "2026-11-16T13:36:20+00:00",
       "baseline": null,
       "status": "blocked",
       "changed": false,
@@ -1673,7 +1672,7 @@
       "corpora": [
         "mo-rules"
       ],
-      "checked": "2026-11-09T13:51:51+00:00",
+      "checked": "2026-11-16T13:36:20+00:00",
       "baseline": null,
       "status": "blocked",
       "changed": false,
@@ -1688,7 +1687,7 @@
       "corpora": [
         "mo-rules"
       ],
-      "checked": "2026-11-09T13:51:51+00:00",
+      "checked": "2026-11-16T13:36:20+00:00",
       "baseline": null,
       "status": "blocked",
       "changed": false,
@@ -1703,7 +1702,7 @@
       "corpora": [
         "mo-rules"
       ],
-      "checked": "2026-11-09T13:51:51+00:00",
+      "checked": "2026-11-16T13:36:20+00:00",
       "baseline": null,
       "status": "blocked",
       "changed": false,
@@ -1718,7 +1717,7 @@
       "corpora": [
         "mo-rules"
       ],
-      "checked": "2026-11-09T13:51:51+00:00",
+      "checked": "2026-11-16T13:36:20+00:00",
       "baseline": null,
       "status": "blocked",
       "changed": false,
@@ -1733,7 +1732,7 @@
       "corpora": [
         "mo-rules"
       ],
-      "checked": "2026-11-09T13:51:51+00:00",
+      "checked": "2026-11-16T13:36:20+00:00",
       "baseline": null,
       "status": "blocked",
       "changed": false,
@@ -1748,7 +1747,7 @@
       "corpora": [
         "mo-rules"
       ],
-      "checked": "2026-11-09T13:51:51+00:00",
+      "checked": "2026-11-16T13:36:20+00:00",
       "baseline": null,
       "status": "blocked",
       "changed": false,
@@ -1763,7 +1762,7 @@
       "corpora": [
         "mo-rules"
       ],
-      "checked": "2026-11-09T13:51:51+00:00",
+      "checked": "2026-11-16T13:36:20+00:00",
       "baseline": null,
       "status": "blocked",
       "changed": false,
@@ -1778,7 +1777,7 @@
       "corpora": [
         "mo-rules"
       ],
-      "checked": "2026-11-09T13:51:51+00:00",
+      "checked": "2026-11-16T13:36:20+00:00",
       "baseline": null,
       "status": "blocked",
       "changed": false,
@@ -1793,7 +1792,7 @@
       "corpora": [
         "mo-rules"
       ],
-      "checked": "2026-11-09T13:51:51+00:00",
+      "checked": "2026-11-16T13:36:20+00:00",
       "baseline": null,
       "status": "blocked",
       "changed": false,
@@ -1808,7 +1807,7 @@
       "corpora": [
         "mo-rules"
       ],
-      "checked": "2026-11-09T13:51:51+00:00",
+      "checked": "2026-11-16T13:36:20+00:00",
       "baseline": null,
       "status": "blocked",
       "changed": false,
@@ -1823,7 +1822,7 @@
       "corpora": [
         "mo-rules"
       ],
-      "checked": "2026-11-09T13:51:51+00:00",
+      "checked": "2026-11-16T13:36:20+00:00",
       "baseline": null,
       "status": "blocked",
       "changed": false,
@@ -1838,7 +1837,7 @@
       "corpora": [
         "mo-rules"
       ],
-      "checked": "2026-11-09T13:51:51+00:00",
+      "checked": "2026-11-16T13:36:20+00:00",
       "baseline": null,
       "status": "blocked",
       "changed": false,
@@ -1853,7 +1852,7 @@
       "corpora": [
         "mo-rules"
       ],
-      "checked": "2026-11-09T13:51:51+00:00",
+      "checked": "2026-11-16T13:36:20+00:00",
       "baseline": null,
       "status": "blocked",
       "changed": false,
@@ -1868,7 +1867,7 @@
       "corpora": [
         "mo-rules"
       ],
-      "checked": "2026-11-09T13:51:51+00:00",
+      "checked": "2026-11-16T13:36:20+00:00",
       "baseline": null,
       "status": "blocked",
       "changed": false,
@@ -1883,7 +1882,7 @@
       "corpora": [
         "mo-rules"
       ],
-      "checked": "2026-11-09T13:51:51+00:00",
+      "checked": "2026-11-16T13:36:20+00:00",
       "baseline": null,
       "status": "blocked",
       "changed": false,
@@ -1898,7 +1897,7 @@
       "corpora": [
         "mo-rules"
       ],
-      "checked": "2026-11-09T13:51:51+00:00",
+      "checked": "2026-11-16T13:36:20+00:00",
       "baseline": null,
       "status": "blocked",
       "changed": false,
@@ -1913,7 +1912,7 @@
       "corpora": [
         "mo-rules"
       ],
-      "checked": "2026-11-09T13:51:51+00:00",
+      "checked": "2026-11-16T13:36:20+00:00",
       "baseline": null,
       "status": "blocked",
       "changed": false,
@@ -1928,7 +1927,7 @@
       "corpora": [
         "mo-rules"
       ],
-      "checked": "2026-11-09T13:51:51+00:00",
+      "checked": "2026-11-16T13:36:20+00:00",
       "baseline": null,
       "status": "blocked",
       "changed": false,
@@ -1943,7 +1942,7 @@
       "corpora": [
         "mo-rules"
       ],
-      "checked": "2026-11-09T13:51:51+00:00",
+      "checked": "2026-11-16T13:36:20+00:00",
       "baseline": null,
       "status": "blocked",
       "changed": false,
@@ -1958,7 +1957,7 @@
       "corpora": [
         "mo-rules"
       ],
-      "checked": "2026-11-09T13:51:51+00:00",
+      "checked": "2026-11-16T13:36:20+00:00",
       "baseline": null,
       "status": "blocked",
       "changed": false,
@@ -1973,7 +1972,7 @@
       "corpora": [
         "mo-rules"
       ],
-      "checked": "2026-11-09T13:51:51+00:00",
+      "checked": "2026-11-16T13:36:20+00:00",
       "baseline": null,
       "status": "blocked",
       "changed": false,
@@ -1988,7 +1987,7 @@
       "corpora": [
         "mo-rules"
       ],
-      "checked": "2026-11-09T13:51:51+00:00",
+      "checked": "2026-11-16T13:36:20+00:00",
       "baseline": null,
       "status": "blocked",
       "changed": false,
@@ -2003,7 +2002,7 @@
       "corpora": [
         "mo-rules"
       ],
-      "checked": "2026-11-09T13:51:51+00:00",
+      "checked": "2026-11-16T13:36:20+00:00",
       "baseline": null,
       "status": "blocked",
       "changed": false,
@@ -2018,7 +2017,7 @@
       "corpora": [
         "mo-rules"
       ],
-      "checked": "2026-11-09T13:51:51+00:00",
+      "checked": "2026-11-16T13:36:20+00:00",
       "baseline": null,
       "status": "blocked",
       "changed": false,
@@ -2033,7 +2032,7 @@
       "corpora": [
         "mo-rules"
       ],
-      "checked": "2026-11-09T13:51:51+00:00",
+      "checked": "2026-11-16T13:36:20+00:00",
       "baseline": null,
       "status": "blocked",
       "changed": false,
@@ -2048,7 +2047,7 @@
       "corpora": [
         "mo-rules"
       ],
-      "checked": "2026-11-09T13:51:51+00:00",
+      "checked": "2026-11-16T13:36:20+00:00",
       "baseline": null,
       "status": "blocked",
       "changed": false,
@@ -2063,7 +2062,7 @@
       "corpora": [
         "mo-rules"
       ],
-      "checked": "2026-11-09T13:51:51+00:00",
+      "checked": "2026-11-16T13:36:20+00:00",
       "baseline": null,
       "status": "blocked",
       "changed": false,
@@ -2078,7 +2077,7 @@
       "corpora": [
         "mo-rules"
       ],
-      "checked": "2026-11-09T13:51:51+00:00",
+      "checked": "2026-11-16T13:36:20+00:00",
       "baseline": null,
       "status": "blocked",
       "changed": false,
@@ -2093,7 +2092,7 @@
       "corpora": [
         "mo-rules"
       ],
-      "checked": "2026-11-09T13:51:51+00:00",
+      "checked": "2026-11-16T13:36:20+00:00",
       "baseline": null,
       "status": "blocked",
       "changed": false,
@@ -2108,7 +2107,7 @@
       "corpora": [
         "mo-rules"
       ],
-      "checked": "2026-11-09T13:51:51+00:00",
+      "checked": "2026-11-16T13:36:20+00:00",
       "baseline": null,
       "status": "blocked",
       "changed": false,
@@ -2123,7 +2122,7 @@
       "corpora": [
         "mo-rules"
       ],
-      "checked": "2026-11-09T13:51:51+00:00",
+      "checked": "2026-11-16T13:36:20+00:00",
       "baseline": null,
       "status": "blocked",
       "changed": false,
@@ -2138,7 +2137,7 @@
       "corpora": [
         "mo-rules"
       ],
-      "checked": "2026-11-09T13:51:51+00:00",
+      "checked": "2026-11-16T13:36:20+00:00",
       "baseline": null,
       "status": "blocked",
       "changed": false,
@@ -2153,7 +2152,7 @@
       "corpora": [
         "mo-rules"
       ],
-      "checked": "2026-11-09T13:51:51+00:00",
+      "checked": "2026-11-16T13:36:20+00:00",
       "baseline": null,
       "status": "blocked",
       "changed": false,
@@ -2168,7 +2167,7 @@
       "corpora": [
         "mo-rules"
       ],
-      "checked": "2026-11-09T13:51:51+00:00",
+      "checked": "2026-11-16T13:36:20+00:00",
       "baseline": null,
       "status": "blocked",
       "changed": false,
@@ -2183,7 +2182,7 @@
       "corpora": [
         "mo-rules"
       ],
-      "checked": "2026-11-09T13:51:51+00:00",
+      "checked": "2026-11-16T13:36:20+00:00",
       "baseline": null,
       "status": "blocked",
       "changed": false,
@@ -2198,7 +2197,7 @@
       "corpora": [
         "mo-rules"
       ],
-      "checked": "2026-11-09T13:51:51+00:00",
+      "checked": "2026-11-16T13:36:20+00:00",
       "baseline": null,
       "status": "blocked",
       "changed": false,
@@ -2213,7 +2212,7 @@
       "corpora": [
         "mo-rules"
       ],
-      "checked": "2026-11-09T13:51:51+00:00",
+      "checked": "2026-11-16T13:36:20+00:00",
       "baseline": null,
       "status": "blocked",
       "changed": false,
@@ -2228,7 +2227,7 @@
       "corpora": [
         "mo-rules"
       ],
-      "checked": "2026-11-09T13:51:51+00:00",
+      "checked": "2026-11-16T13:36:20+00:00",
       "baseline": null,
       "status": "blocked",
       "changed": false,
@@ -2243,7 +2242,7 @@
       "corpora": [
         "mo-rules"
       ],
-      "checked": "2026-11-09T13:51:51+00:00",
+      "checked": "2026-11-16T13:36:20+00:00",
       "baseline": null,
       "status": "blocked",
       "changed": false,
@@ -2258,7 +2257,7 @@
       "corpora": [
         "mo-rules"
       ],
-      "checked": "2026-11-09T13:51:51+00:00",
+      "checked": "2026-11-16T13:36:20+00:00",
       "baseline": null,
       "status": "blocked",
       "changed": false,
@@ -2273,7 +2272,7 @@
       "corpora": [
         "mo-rules"
       ],
-      "checked": "2026-11-09T13:51:51+00:00",
+      "checked": "2026-11-16T13:36:20+00:00",
       "baseline": null,
       "status": "blocked",
       "changed": false,
@@ -2288,7 +2287,7 @@
       "corpora": [
         "mo-rules"
       ],
-      "checked": "2026-11-09T13:51:51+00:00",
+      "checked": "2026-11-16T13:36:20+00:00",
       "baseline": null,
       "status": "blocked",
       "changed": false,
@@ -2303,7 +2302,7 @@
       "corpora": [
         "mo-rules"
       ],
-      "checked": "2026-11-09T13:51:51+00:00",
+      "checked": "2026-11-16T13:36:20+00:00",
       "baseline": null,
       "status": "blocked",
       "changed": false,
@@ -2318,7 +2317,7 @@
       "corpora": [
         "mo-rules"
       ],
-      "checked": "2026-11-09T13:51:51+00:00",
+      "checked": "2026-11-16T13:36:20+00:00",
       "baseline": null,
       "status": "blocked",
       "changed": false,
@@ -2333,7 +2332,7 @@
       "corpora": [
         "mo-rules"
       ],
-      "checked": "2026-11-09T13:51:51+00:00",
+      "checked": "2026-11-16T13:36:20+00:00",
       "baseline": null,
       "status": "blocked",
       "changed": false,
@@ -2348,7 +2347,7 @@
       "corpora": [
         "mo-rules"
       ],
-      "checked": "2026-11-09T13:51:51+00:00",
+      "checked": "2026-11-16T13:36:20+00:00",
       "baseline": null,
       "status": "blocked",
       "changed": false,
@@ -2363,7 +2362,7 @@
       "corpora": [
         "mo-rules"
       ],
-      "checked": "2026-11-09T13:51:51+00:00",
+      "checked": "2026-11-16T13:36:20+00:00",
       "baseline": null,
       "status": "blocked",
       "changed": false,
@@ -2378,7 +2377,7 @@
       "corpora": [
         "mo-rules"
       ],
-      "checked": "2026-11-09T13:51:51+00:00",
+      "checked": "2026-11-16T13:36:20+00:00",
       "baseline": null,
       "status": "blocked",
       "changed": false,
@@ -2393,7 +2392,7 @@
       "corpora": [
         "mo-rules"
       ],
-      "checked": "2026-11-09T13:51:51+00:00",
+      "checked": "2026-11-16T13:36:20+00:00",
       "baseline": null,
       "status": "blocked",
       "changed": false,
@@ -2408,7 +2407,7 @@
       "corpora": [
         "mo-const"
       ],
-      "checked": "2026-11-09T13:51:51+00:00",
+      "checked": "2026-11-16T13:36:20+00:00",
       "baseline": "sha256:13b41eb99b8bc7d90ba41b4807ef06f557bac73bc4f5cc446f60a8dfca6e0729",
       "status": "unchanged",
       "changed": false,
@@ -2430,7 +2429,7 @@
       "corpora": [
         "mo-const"
       ],
-      "checked": "2026-11-09T13:51:51+00:00",
+      "checked": "2026-11-16T13:36:20+00:00",
       "baseline": "sha256:4d3a6f103f7a8e716d345eafb64d25dc7845cfb8c7e9168cd04144b677fbc837",
       "status": "unchanged",
       "changed": false,
@@ -2452,7 +2451,7 @@
       "corpora": [
         "mo-const"
       ],
-      "checked": "2026-11-09T13:51:51+00:00",
+      "checked": "2026-11-16T13:36:20+00:00",
       "baseline": "sha256:a0c6e8a57f9a73cd0c7b1a42b902cd92d06a4e15052123cf0dcef27871d61f7d",
       "status": "unchanged",
       "changed": false,
@@ -2474,7 +2473,7 @@
       "corpora": [
         "mo-const"
       ],
-      "checked": "2026-11-09T13:51:51+00:00",
+      "checked": "2026-11-16T13:36:20+00:00",
       "baseline": "sha256:0b89b079e6d39b2ba6a750e30216cd2476ba42bd60acf5e8dfd8467fc485076e",
       "status": "unchanged",
       "changed": false,
@@ -2496,7 +2495,7 @@
       "corpora": [
         "mo-rules"
       ],
-      "checked": "2026-11-09T13:51:51+00:00",
+      "checked": "2026-11-16T13:36:20+00:00",
       "baseline": "sha256:c13234ca5aefeb88b7ad65fb6b0c8527272c973bafa2924ba95d7ab60f75e385",
       "status": "unchanged",
       "changed": false,
@@ -2518,7 +2517,7 @@
       "corpora": [
         "mo-rules"
       ],
-      "checked": "2026-11-09T13:51:51+00:00",
+      "checked": "2026-11-16T13:36:20+00:00",
       "baseline": "sha256:3e595accc5d5eff4f06be4b7705d6949299cfb73837bb4303f0a959a79ef0f11",
       "status": "unchanged",
       "changed": false,
@@ -2540,7 +2539,7 @@
       "corpora": [
         "mo-rules"
       ],
-      "checked": "2026-11-09T13:51:51+00:00",
+      "checked": "2026-11-16T13:36:20+00:00",
       "baseline": "sha256:53ee343a5263aa70123c4bd1a0d86748d7b170ecfbb49af036310fe0935c5a33",
       "status": "unchanged",
       "changed": false,
@@ -2562,18 +2561,18 @@
       "corpora": [
         "mo-rsmo"
       ],
-      "checked": "2026-11-09T13:51:51+00:00",
-      "baseline": "sha256:e2381b9cfa1d94dc1b7bd2ae6feda8e3b973123647a782bec0ce52c7a1f40d03",
+      "checked": "2026-11-16T13:36:20+00:00",
+      "baseline": "sha256:5a894bb01086f8b8890309c24b87eccb33e80efc1a49e4d830d8873395599484",
       "status": "changed",
       "changed": true,
       "baseline_from": "previous-report",
-      "observed": "sha256:5a894bb01086f8b8890309c24b87eccb33e80efc1a49e4d830d8873395599484",
+      "observed": "sha256:fa0159ade65711c8e58286f7ae09853b9c6c0fc3ef2341ff4f232ac4e3bcf196",
       "http": {
         "status": 200,
         "etag": null,
         "last_modified": null,
-        "hash": "sha256:5a894bb01086f8b8890309c24b87eccb33e80efc1a49e4d830d8873395599484",
-        "length": 3856
+        "hash": "sha256:fa0159ade65711c8e58286f7ae09853b9c6c0fc3ef2341ff4f232ac4e3bcf196",
+        "length": 3857
       },
       "affected_norms": [],
       "new_since_last_check": true
@@ -2585,18 +2584,18 @@
       "corpora": [
         "mo-rsmo"
       ],
-      "checked": "2026-11-09T13:51:51+00:00",
-      "baseline": "sha256:4318ee41b5133feff26f0270686c3ff076ca9592c335ed57c51745e92f8223aa",
+      "checked": "2026-11-16T13:36:20+00:00",
+      "baseline": "sha256:b28631512034c525494f0a4b80a631085d32bd2f78b5ad70f9821f6db2836932",
       "status": "changed",
       "changed": true,
       "baseline_from": "previous-report",
-      "observed": "sha256:b28631512034c525494f0a4b80a631085d32bd2f78b5ad70f9821f6db2836932",
+      "observed": "sha256:e2b4ff6e4550f778de29d33a1917637ff856869cee713744c5ac40004212bb67",
       "http": {
         "status": 200,
         "etag": null,
         "last_modified": null,
-        "hash": "sha256:b28631512034c525494f0a4b80a631085d32bd2f78b5ad70f9821f6db2836932",
-        "length": 24571
+        "hash": "sha256:e2b4ff6e4550f778de29d33a1917637ff856869cee713744c5ac40004212bb67",
+        "length": 24572
       },
       "affected_norms": [],
       "new_since_last_check": true
@@ -2608,18 +2607,18 @@
       "corpora": [
         "mo-rsmo"
       ],
-      "checked": "2026-11-09T13:51:51+00:00",
-      "baseline": "sha256:02a6964ca63497c8de6aaad611a336c317407c5e7b93f0fbb1df27acfb45aaf9",
+      "checked": "2026-11-16T13:36:20+00:00",
+      "baseline": "sha256:8d1a667125f59a0d99c14c9b5b813a2ad8d745d9c6823b374c12c73f6dd0d40b",
       "status": "changed",
       "changed": true,
       "baseline_from": "previous-report",
-      "observed": "sha256:8d1a667125f59a0d99c14c9b5b813a2ad8d745d9c6823b374c12c73f6dd0d40b",
+      "observed": "sha256:7dbb8d4ea22e3199fc6baae3e61025e4f859c72becb47e3192b38e3975e360ec",
       "http": {
         "status": 200,
         "etag": null,
         "last_modified": null,
-        "hash": "sha256:8d1a667125f59a0d99c14c9b5b813a2ad8d745d9c6823b374c12c73f6dd0d40b",
-        "length": 11539
+        "hash": "sha256:7dbb8d4ea22e3199fc6baae3e61025e4f859c72becb47e3192b38e3975e360ec",
+        "length": 11540
       },
       "affected_norms": [],
       "new_since_last_check": true
@@ -2631,18 +2630,18 @@
       "corpora": [
         "mo-rsmo"
       ],
-      "checked": "2026-11-09T13:51:51+00:00",
-      "baseline": "sha256:377b360cebcbefd7d3b6b00024010a45f1c0e6c447b97bd00a6d1bf7a53035b7",
+      "checked": "2026-11-16T13:36:20+00:00",
+      "baseline": "sha256:08ed08537041f660c387baa7206f07da4c1d494a7b4df666f0c05169448e70c9",
       "status": "changed",
       "changed": true,
       "baseline_from": "previous-report",
-      "observed": "sha256:08ed08537041f660c387baa7206f07da4c1d494a7b4df666f0c05169448e70c9",
+      "observed": "sha256:ce6d43310cfd7dade6aa0b55ad7227ee4811b60ab9ef7680969b7fb83358e221",
       "http": {
         "status": 200,
         "etag": null,
         "last_modified": null,
-        "hash": "sha256:08ed08537041f660c387baa7206f07da4c1d494a7b4df666f0c05169448e70c9",
-        "length": 2879
+        "hash": "sha256:ce6d43310cfd7dade6aa0b55ad7227ee4811b60ab9ef7680969b7fb83358e221",
+        "length": 2880
       },
       "affected_norms": [],
       "new_since_last_check": true
@@ -2654,18 +2653,18 @@
       "corpora": [
         "mo-rsmo"
       ],
-      "checked": "2026-11-09T13:51:51+00:00",
-      "baseline": "sha256:e6146223889d12c9ba0ddf4f0f41f2cfd5f1ebee8899fec564a2372358199e29",
+      "checked": "2026-11-16T13:36:20+00:00",
+      "baseline": "sha256:b57ead05c3aeb5b2d2ba198e8e6af899353dad5358262b8135e62a2d5892193a",
       "status": "changed",
       "changed": true,
       "baseline_from": "previous-report",
-      "observed": "sha256:b57ead05c3aeb5b2d2ba198e8e6af899353dad5358262b8135e62a2d5892193a",
+      "observed": "sha256:4cd24ad71dcd4503d340bfe73f7c124eaae4d000a38801d97557b02de47aa9a5",
       "http": {
         "status": 200,
         "etag": null,
         "last_modified": null,
-        "hash": "sha256:b57ead05c3aeb5b2d2ba198e8e6af899353dad5358262b8135e62a2d5892193a",
-        "length": 3438
+        "hash": "sha256:4cd24ad71dcd4503d340bfe73f7c124eaae4d000a38801d97557b02de47aa9a5",
+        "length": 3439
       },
       "affected_norms": [],
       "new_since_last_check": true
@@ -2677,18 +2676,18 @@
       "corpora": [
         "mo-rsmo"
       ],
-      "checked": "2026-11-09T13:51:51+00:00",
-      "baseline": "sha256:70f6294370c84b266e868ff8a115a69ac4de02d0fd4fd085a24c5ba9c29516d2",
+      "checked": "2026-11-16T13:36:20+00:00",
+      "baseline": "sha256:0b7e51149072a9c07e3c2dee8c1f8268031ac3841d91a0e6bb5b029f3fdee1cb",
       "status": "changed",
       "changed": true,
       "baseline_from": "previous-report",
-      "observed": "sha256:0b7e51149072a9c07e3c2dee8c1f8268031ac3841d91a0e6bb5b029f3fdee1cb",
+      "observed": "sha256:f4f4df28d71face4efb76ba55ce61c096e5b0f76f0c59923023f52876402d404",
       "http": {
         "status": 200,
         "etag": null,
         "last_modified": null,
-        "hash": "sha256:0b7e51149072a9c07e3c2dee8c1f8268031ac3841d91a0e6bb5b029f3fdee1cb",
-        "length": 13741
+        "hash": "sha256:f4f4df28d71face4efb76ba55ce61c096e5b0f76f0c59923023f52876402d404",
+        "length": 13742
       },
       "affected_norms": [],
       "new_since_last_check": true
@@ -2700,18 +2699,18 @@
       "corpora": [
         "mo-rsmo"
       ],
-      "checked": "2026-11-09T13:51:51+00:00",
-      "baseline": "sha256:1f03540c80dcad94adcc54cd15308ef009686f9c2d9f1ce9f8737a97e4c4ffb9",
+      "checked": "2026-11-16T13:36:20+00:00",
+      "baseline": "sha256:25c49b439745a507b310f56316fc4b5d5c4ea897d34924630ba565e5e61e48cf",
       "status": "changed",
       "changed": true,
       "baseline_from": "previous-report",
-      "observed": "sha256:25c49b439745a507b310f56316fc4b5d5c4ea897d34924630ba565e5e61e48cf",
+      "observed": "sha256:2541be6fc5020092b76d5413441e476c89b22795cb21d4d5d98153be69951479",
       "http": {
         "status": 200,
         "etag": null,
         "last_modified": null,
-        "hash": "sha256:25c49b439745a507b310f56316fc4b5d5c4ea897d34924630ba565e5e61e48cf",
-        "length": 5653
+        "hash": "sha256:2541be6fc5020092b76d5413441e476c89b22795cb21d4d5d98153be69951479",
+        "length": 5654
       },
       "affected_norms": [],
       "new_since_last_check": true
@@ -2723,18 +2722,18 @@
       "corpora": [
         "mo-rsmo"
       ],
-      "checked": "2026-11-09T13:51:51+00:00",
-      "baseline": "sha256:3b4995e49546c2d69e65f5b1bad8fab9d305af4f4e0017fafffc550a6eb73281",
+      "checked": "2026-11-16T13:36:20+00:00",
+      "baseline": "sha256:ab53aa4978ec5a2b861f4adb17d04b2d114f72ed1ce3a76af26806e55d3b17e4",
       "status": "changed",
       "changed": true,
       "baseline_from": "previous-report",
-      "observed": "sha256:ab53aa4978ec5a2b861f4adb17d04b2d114f72ed1ce3a76af26806e55d3b17e4",
+      "observed": "sha256:896b6013c5ce781e09c8b982b5df6e74b603f8650ab23dca2cd9963f26c02e73",
       "http": {
         "status": 200,
         "etag": null,
         "last_modified": null,
-        "hash": "sha256:ab53aa4978ec5a2b861f4adb17d04b2d114f72ed1ce3a76af26806e55d3b17e4",
-        "length": 16071
+        "hash": "sha256:896b6013c5ce781e09c8b982b5df6e74b603f8650ab23dca2cd9963f26c02e73",
+        "length": 16072
       },
       "affected_norms": [],
       "new_since_last_check": true
@@ -2746,18 +2745,18 @@
       "corpora": [
         "mo-rsmo"
       ],
-      "checked": "2026-11-09T13:51:51+00:00",
-      "baseline": "sha256:be56f279b671fea70b8a2188286ca73a7abf1807e8606321f774084c09696df5",
+      "checked": "2026-11-16T13:36:20+00:00",
+      "baseline": "sha256:b6510947a498697dd04210a9d8c42bcc567810faa67daa818bb341bf0cf0a9ca",
       "status": "changed",
       "changed": true,
       "baseline_from": "previous-report",
-      "observed": "sha256:b6510947a498697dd04210a9d8c42bcc567810faa67daa818bb341bf0cf0a9ca",
+      "observed": "sha256:12beea8e6e766ab43d66d66570248c198c1c9f07e92042f52d13bfebdb6f1c9e",
       "http": {
         "status": 200,
         "etag": null,
         "last_modified": null,
-        "hash": "sha256:b6510947a498697dd04210a9d8c42bcc567810faa67daa818bb341bf0cf0a9ca",
-        "length": 6140
+        "hash": "sha256:12beea8e6e766ab43d66d66570248c198c1c9f07e92042f52d13bfebdb6f1c9e",
+        "length": 6141
       },
       "affected_norms": [],
       "new_since_last_check": true
@@ -2769,18 +2768,18 @@
       "corpora": [
         "mo-rsmo"
       ],
-      "checked": "2026-11-09T13:51:51+00:00",
-      "baseline": "sha256:1e456eef1427625775ea035c26f21dbe0324517c8d21eef97f8429ab5e6cbf2e",
+      "checked": "2026-11-16T13:36:20+00:00",
+      "baseline": "sha256:99e5a1b9ceb22f29e05f03608412de32b2e33fea82cd7ef28284ca50368908e5",
       "status": "changed",
       "changed": true,
       "baseline_from": "previous-report",
-      "observed": "sha256:99e5a1b9ceb22f29e05f03608412de32b2e33fea82cd7ef28284ca50368908e5",
+      "observed": "sha256:54e7aa0f402ad26d10af74e6b0a8b2569e7c08f2e5be5aef2e389e65e6e12e7e",
       "http": {
         "status": 200,
         "etag": null,
         "last_modified": null,
-        "hash": "sha256:99e5a1b9ceb22f29e05f03608412de32b2e33fea82cd7ef28284ca50368908e5",
-        "length": 7089
+        "hash": "sha256:54e7aa0f402ad26d10af74e6b0a8b2569e7c08f2e5be5aef2e389e65e6e12e7e",
+        "length": 6940
       },
       "affected_norms": [],
       "new_since_last_check": true
@@ -2792,18 +2791,18 @@
       "corpora": [
         "mo-rsmo"
       ],
-      "checked": "2026-11-09T13:51:51+00:00",
-      "baseline": "sha256:5cb801293dd9f43c0a3dfc9794add5de729322fe84a38ba2349e470b5c1c38a8",
+      "checked": "2026-11-16T13:36:20+00:00",
+      "baseline": "sha256:7ae8f40e22539075a6f700d31a7197f79cf3b6b02d28ce759242bfe4c258a336",
       "status": "changed",
       "changed": true,
       "baseline_from": "previous-report",
-      "observed": "sha256:7ae8f40e22539075a6f700d31a7197f79cf3b6b02d28ce759242bfe4c258a336",
+      "observed": "sha256:3fcf0c65c36d1e22ca9103cf66538baa8026ca4a86e67c43a2f1dff646f62350",
       "http": {
         "status": 200,
         "etag": null,
         "last_modified": null,
-        "hash": "sha256:7ae8f40e22539075a6f700d31a7197f79cf3b6b02d28ce759242bfe4c258a336",
-        "length": 5629
+        "hash": "sha256:3fcf0c65c36d1e22ca9103cf66538baa8026ca4a86e67c43a2f1dff646f62350",
+        "length": 5630
       },
       "affected_norms": [],
       "new_since_last_check": true
@@ -2815,18 +2814,18 @@
       "corpora": [
         "mo-rsmo"
       ],
-      "checked": "2026-11-09T13:51:51+00:00",
-      "baseline": "sha256:dc7d16d075e561e3f2bfd5e987735acd2a38615e773eedd66755a46812ea7446",
+      "checked": "2026-11-16T13:36:20+00:00",
+      "baseline": "sha256:edaddebdfebfbbff97c0334c3bb67395ceefa13a2ec7a8e52251f84548726225",
       "status": "changed",
       "changed": true,
       "baseline_from": "previous-report",
-      "observed": "sha256:edaddebdfebfbbff97c0334c3bb67395ceefa13a2ec7a8e52251f84548726225",
+      "observed": "sha256:8d02c8d69369e5740df310806eccd718b3e6b3934cd38c8ddcfa508d49921f90",
       "http": {
         "status": 200,
         "etag": null,
         "last_modified": null,
-        "hash": "sha256:edaddebdfebfbbff97c0334c3bb67395ceefa13a2ec7a8e52251f84548726225",
-        "length": 3469
+        "hash": "sha256:8d02c8d69369e5740df310806eccd718b3e6b3934cd38c8ddcfa508d49921f90",
+        "length": 3470
       },
       "affected_norms": [],
       "new_since_last_check": true
@@ -2838,18 +2837,18 @@
       "corpora": [
         "mo-rsmo"
       ],
-      "checked": "2026-11-09T13:51:51+00:00",
-      "baseline": "sha256:12a51318afa34bf68f54102c4476fb3d0b4c96b926150a3694a16ed7566ea8a9",
+      "checked": "2026-11-16T13:36:20+00:00",
+      "baseline": "sha256:eca3d17c4432aaace7c5c1d59a3ce49349d9c4e5d13f58e48dd26e41e6f35d2b",
       "status": "changed",
       "changed": true,
       "baseline_from": "previous-report",
-      "observed": "sha256:eca3d17c4432aaace7c5c1d59a3ce49349d9c4e5d13f58e48dd26e41e6f35d2b",
+      "observed": "sha256:0ace20bdbbb2dd350ab7afa67da4c7f43dd91e38d92f4a7a7a7185c71baeac8f",
       "http": {
         "status": 200,
         "etag": null,
         "last_modified": null,
-        "hash": "sha256:eca3d17c4432aaace7c5c1d59a3ce49349d9c4e5d13f58e48dd26e41e6f35d2b",
-        "length": 3627
+        "hash": "sha256:0ace20bdbbb2dd350ab7afa67da4c7f43dd91e38d92f4a7a7a7185c71baeac8f",
+        "length": 3628
       },
       "affected_norms": [],
       "new_since_last_check": true
@@ -2861,18 +2860,18 @@
       "corpora": [
         "mo-rsmo"
       ],
-      "checked": "2026-11-09T13:51:51+00:00",
-      "baseline": "sha256:45fb42eaf43d0764c65e15b0cf6608000535a850a9fe22d8830a1851e4d29f78",
+      "checked": "2026-11-16T13:36:20+00:00",
+      "baseline": "sha256:f066933b623f4eb84638b270b424cac1f914dc9d465532b2a737ec2b884e7509",
       "status": "changed",
       "changed": true,
       "baseline_from": "previous-report",
-      "observed": "sha256:f066933b623f4eb84638b270b424cac1f914dc9d465532b2a737ec2b884e7509",
+      "observed": "sha256:dc9c8463420c46f27638e6336c26165266ff90de84844b8d9e13053af447fa51",
       "http": {
         "status": 200,
         "etag": null,
         "last_modified": null,
-        "hash": "sha256:f066933b623f4eb84638b270b424cac1f914dc9d465532b2a737ec2b884e7509",
-        "length": 5496
+        "hash": "sha256:dc9c8463420c46f27638e6336c26165266ff90de84844b8d9e13053af447fa51",
+        "length": 5497
       },
       "affected_norms": [],
       "new_since_last_check": true
@@ -2884,18 +2883,18 @@
       "corpora": [
         "mo-rsmo"
       ],
-      "checked": "2026-11-09T13:51:51+00:00",
-      "baseline": "sha256:f3b29e13d329c6fc318757d34ef08e1f2f223ee95297ce9ef20e6556105cc154",
+      "checked": "2026-11-16T13:36:20+00:00",
+      "baseline": "sha256:7d50bdee68daadeedf51835a58bfe461225599f3cd7cb15e49b46b66875192a0",
       "status": "changed",
       "changed": true,
       "baseline_from": "previous-report",
-      "observed": "sha256:7d50bdee68daadeedf51835a58bfe461225599f3cd7cb15e49b46b66875192a0",
+      "observed": "sha256:48adca29c36f0c6777fd33d0c07899c3dfa0dd5a495a5e49ad026a238b57df8f",
       "http": {
         "status": 200,
         "etag": null,
         "last_modified": null,
-        "hash": "sha256:7d50bdee68daadeedf51835a58bfe461225599f3cd7cb15e49b46b66875192a0",
-        "length": 5182
+        "hash": "sha256:48adca29c36f0c6777fd33d0c07899c3dfa0dd5a495a5e49ad026a238b57df8f",
+        "length": 5183
       },
       "affected_norms": [],
       "new_since_last_check": true
@@ -2907,18 +2906,18 @@
       "corpora": [
         "mo-rsmo"
       ],
-      "checked": "2026-11-09T13:51:51+00:00",
-      "baseline": "sha256:5d126318de4f3227c5eefd5bd32dc24257baa2a2dc199a9095d8d47238a43b1b",
+      "checked": "2026-11-16T13:36:20+00:00",
+      "baseline": "sha256:f7b7712d89fd94be7149419f256b253b182182671d62ef84bb5e6edfac5c2ecd",
       "status": "changed",
       "changed": true,
       "baseline_from": "previous-report",
-      "observed": "sha256:f7b7712d89fd94be7149419f256b253b182182671d62ef84bb5e6edfac5c2ecd",
+      "observed": "sha256:1ac203d2b81eabb3048c8cd3d34ea1911af4622ac624df8535ca5dd1898eae52",
       "http": {
         "status": 200,
         "etag": null,
         "last_modified": null,
-        "hash": "sha256:f7b7712d89fd94be7149419f256b253b182182671d62ef84bb5e6edfac5c2ecd",
-        "length": 7200
+        "hash": "sha256:1ac203d2b81eabb3048c8cd3d34ea1911af4622ac624df8535ca5dd1898eae52",
+        "length": 7201
       },
       "affected_norms": [],
       "new_since_last_check": true
@@ -2930,18 +2929,18 @@
       "corpora": [
         "mo-rsmo"
       ],
-      "checked": "2026-11-09T13:51:51+00:00",
-      "baseline": "sha256:fc620250e9dad62173f3fdfdd883082fbdbd5d1de698011090c501e272d6bbb2",
+      "checked": "2026-11-16T13:36:20+00:00",
+      "baseline": "sha256:5e5d2d736ae9ff687baf96959b8f4e254e30ffea9a38d7d1e2056ae161409160",
       "status": "changed",
       "changed": true,
       "baseline_from": "previous-report",
-      "observed": "sha256:5e5d2d736ae9ff687baf96959b8f4e254e30ffea9a38d7d1e2056ae161409160",
+      "observed": "sha256:77150823b3d66916439528625b441ab8362fb6e7e999535d7f9c3f5b20348552",
       "http": {
         "status": 200,
         "etag": null,
         "last_modified": null,
-        "hash": "sha256:5e5d2d736ae9ff687baf96959b8f4e254e30ffea9a38d7d1e2056ae161409160",
-        "length": 3297
+        "hash": "sha256:77150823b3d66916439528625b441ab8362fb6e7e999535d7f9c3f5b20348552",
+        "length": 3298
       },
       "affected_norms": [],
       "new_since_last_check": true
@@ -2953,18 +2952,18 @@
       "corpora": [
         "mo-rsmo"
       ],
-      "checked": "2026-11-09T13:51:51+00:00",
-      "baseline": "sha256:d59e4b9ced2fa0bf6d973cd71313eeefb4ff1f2b7d9478ecdcb579485536c9c2",
+      "checked": "2026-11-16T13:36:20+00:00",
+      "baseline": "sha256:7c6de806d8bc163df2c73a37a4388dfae47b6063413dd3c5e5e059ee98640a08",
       "status": "changed",
       "changed": true,
       "baseline_from": "previous-report",
-      "observed": "sha256:7c6de806d8bc163df2c73a37a4388dfae47b6063413dd3c5e5e059ee98640a08",
+      "observed": "sha256:828ffd87bec530fdcb1e9354d7e403dff51d32b2160883885065bb023034e631",
       "http": {
         "status": 200,
         "etag": null,
         "last_modified": null,
-        "hash": "sha256:7c6de806d8bc163df2c73a37a4388dfae47b6063413dd3c5e5e059ee98640a08",
-        "length": 11897
+        "hash": "sha256:828ffd87bec530fdcb1e9354d7e403dff51d32b2160883885065bb023034e631",
+        "length": 11898
       },
       "affected_norms": [],
       "new_since_last_check": true
@@ -2976,18 +2975,18 @@
       "corpora": [
         "mo-rsmo"
       ],
-      "checked": "2026-11-09T13:51:51+00:00",
-      "baseline": "sha256:2f685bbda5bc306b6e36246161350d9c157a2a18449bf5061c2f0d5de4359d74",
+      "checked": "2026-11-16T13:36:20+00:00",
+      "baseline": "sha256:c0c3b2f614f1e78a7a49ab6677ac319c4f237172b39d334299f5b385d096ebea",
       "status": "changed",
       "changed": true,
       "baseline_from": "previous-report",
-      "observed": "sha256:c0c3b2f614f1e78a7a49ab6677ac319c4f237172b39d334299f5b385d096ebea",
+      "observed": "sha256:7238579f5305c3b51ffa513738c834b8303201dae03f22e9f73086f15e56469f",
       "http": {
         "status": 200,
         "etag": null,
         "last_modified": null,
-        "hash": "sha256:c0c3b2f614f1e78a7a49ab6677ac319c4f237172b39d334299f5b385d096ebea",
-        "length": 4809
+        "hash": "sha256:7238579f5305c3b51ffa513738c834b8303201dae03f22e9f73086f15e56469f",
+        "length": 4810
       },
       "affected_norms": [],
       "new_since_last_check": true
@@ -2999,18 +2998,18 @@
       "corpora": [
         "mo-rsmo"
       ],
-      "checked": "2026-11-09T13:51:51+00:00",
-      "baseline": "sha256:13f769368404b8d63c6d74fa8b86c7746ff9a268c8b70089273e9f01d70f4216",
+      "checked": "2026-11-16T13:36:20+00:00",
+      "baseline": "sha256:ea82d9261ab86ef6bd4cc8eeba6eabd1e2aa3b86886e1a61320e82e5c04b68f9",
       "status": "changed",
       "changed": true,
       "baseline_from": "previous-report",
-      "observed": "sha256:ea82d9261ab86ef6bd4cc8eeba6eabd1e2aa3b86886e1a61320e82e5c04b68f9",
+      "observed": "sha256:3fcc696548b65764c163c3c2adb8f2f4272b1af10a3571e9a9624cfee951dd80",
       "http": {
         "status": 200,
         "etag": null,
         "last_modified": null,
-        "hash": "sha256:ea82d9261ab86ef6bd4cc8eeba6eabd1e2aa3b86886e1a61320e82e5c04b68f9",
-        "length": 4794
+        "hash": "sha256:3fcc696548b65764c163c3c2adb8f2f4272b1af10a3571e9a9624cfee951dd80",
+        "length": 4795
       },
       "affected_norms": [],
       "new_since_last_check": true
@@ -3022,18 +3021,18 @@
       "corpora": [
         "mo-rsmo"
       ],
-      "checked": "2026-11-09T13:51:51+00:00",
-      "baseline": "sha256:6131ef2a404da928a819588c26598ef82ffa4e112044c6bb9079fef5cd7f831e",
+      "checked": "2026-11-16T13:36:20+00:00",
+      "baseline": "sha256:cefa8fd8e19a794296ec3255ca142a5f81c4078b7bbf9144452f102e1f0c0d4c",
       "status": "changed",
       "changed": true,
       "baseline_from": "previous-report",
-      "observed": "sha256:cefa8fd8e19a794296ec3255ca142a5f81c4078b7bbf9144452f102e1f0c0d4c",
+      "observed": "sha256:c281e4da156c09e5d41bce3f7e001246d41bf3545a8406c7739f2240608e2b83",
       "http": {
         "status": 200,
         "etag": null,
         "last_modified": null,
-        "hash": "sha256:cefa8fd8e19a794296ec3255ca142a5f81c4078b7bbf9144452f102e1f0c0d4c",
-        "length": 6575
+        "hash": "sha256:c281e4da156c09e5d41bce3f7e001246d41bf3545a8406c7739f2240608e2b83",
+        "length": 6576
       },
       "affected_norms": [],
       "new_since_last_check": true
@@ -3045,18 +3044,18 @@
       "corpora": [
         "mo-rsmo"
       ],
-      "checked": "2026-11-09T13:51:51+00:00",
-      "baseline": "sha256:7a3adc155a410264aad5efd7b4b2d2bd40d4d59312e74f2682e7ab730618a202",
+      "checked": "2026-11-16T13:36:20+00:00",
+      "baseline": "sha256:5f96051734f6185e8ddf5ed358246dae1e3d2df20073e64e5cb8ac743496593a",
       "status": "changed",
       "changed": true,
       "baseline_from": "previous-report",
-      "observed": "sha256:5f96051734f6185e8ddf5ed358246dae1e3d2df20073e64e5cb8ac743496593a",
+      "observed": "sha256:f62836a45262961c4150e7668f0107001acdbd19dad3b741d5ce9c8abaad9d77",
       "http": {
         "status": 200,
         "etag": null,
         "last_modified": null,
-        "hash": "sha256:5f96051734f6185e8ddf5ed358246dae1e3d2df20073e64e5cb8ac743496593a",
-        "length": 2593
+        "hash": "sha256:f62836a45262961c4150e7668f0107001acdbd19dad3b741d5ce9c8abaad9d77",
+        "length": 2594
       },
       "affected_norms": [],
       "new_since_last_check": true
@@ -3068,18 +3067,18 @@
       "corpora": [
         "mo-rsmo"
       ],
-      "checked": "2026-11-09T13:51:51+00:00",
-      "baseline": "sha256:15602f3ffce272bea3b8b9d25ddfcaaa9d8dddf863513344709e912f7e9d7b0f",
+      "checked": "2026-11-16T13:36:20+00:00",
+      "baseline": "sha256:7c7bb78e3187a0d888666b2e2a2b462d5d549bd61410cc2c2876822a76485411",
       "status": "changed",
       "changed": true,
       "baseline_from": "previous-report",
-      "observed": "sha256:7c7bb78e3187a0d888666b2e2a2b462d5d549bd61410cc2c2876822a76485411",
+      "observed": "sha256:64be1b51fc4ebee6ff22d9f1a8c34922de92f07c3c0eb8bae49765bcd869c0a5",
       "http": {
         "status": 200,
         "etag": null,
         "last_modified": null,
-        "hash": "sha256:7c7bb78e3187a0d888666b2e2a2b462d5d549bd61410cc2c2876822a76485411",
-        "length": 3768
+        "hash": "sha256:64be1b51fc4ebee6ff22d9f1a8c34922de92f07c3c0eb8bae49765bcd869c0a5",
+        "length": 3769
       },
       "affected_norms": [],
       "new_since_last_check": true
@@ -3091,18 +3090,18 @@
       "corpora": [
         "mo-rsmo"
       ],
-      "checked": "2026-11-09T13:51:51+00:00",
-      "baseline": "sha256:a3ac7030e56f106854f90201ce30ef842a2f8320c9b1e783835e257801281132",
+      "checked": "2026-11-16T13:36:20+00:00",
+      "baseline": "sha256:f70d4e5719ad2012ab31ac2c77f3d6d67dfb82ba80e6a6d44c2953e73739276b",
       "status": "changed",
       "changed": true,
       "baseline_from": "previous-report",
-      "observed": "sha256:f70d4e5719ad2012ab31ac2c77f3d6d67dfb82ba80e6a6d44c2953e73739276b",
+      "observed": "sha256:b0c98dcd83ed1b9cc0ba91dd9fc189c5e55b7d89c7faaac1f26d39dd1b672b75",
       "http": {
         "status": 200,
         "etag": null,
         "last_modified": null,
-        "hash": "sha256:f70d4e5719ad2012ab31ac2c77f3d6d67dfb82ba80e6a6d44c2953e73739276b",
-        "length": 6751
+        "hash": "sha256:b0c98dcd83ed1b9cc0ba91dd9fc189c5e55b7d89c7faaac1f26d39dd1b672b75",
+        "length": 6752
       },
       "affected_norms": [],
       "new_since_last_check": true
@@ -3114,7 +3113,7 @@
       "corpora": [
         "us-usc"
       ],
-      "checked": "2026-11-09T13:51:51+00:00",
+      "checked": "2026-11-16T13:36:20+00:00",
       "baseline": null,
       "status": "error",
       "changed": false,
@@ -3129,7 +3128,7 @@
       "corpora": [
         "us-cfr"
       ],
-      "checked": "2026-11-09T13:51:51+00:00",
+      "checked": "2026-11-16T13:36:20+00:00",
       "baseline": "e94ebae5c45e3383",
       "status": "skipped",
       "changed": false,
@@ -3143,7 +3142,7 @@
       "corpora": [
         "us-const"
       ],
-      "checked": "2026-11-09T13:51:51+00:00",
+      "checked": "2026-11-16T13:36:20+00:00",
       "baseline": "sha256:6630cd41b53b1624ee3854c5b44533104b5e74787c4a9370e821d8c2adf6a841",
       "status": "unchanged",
       "changed": false,
@@ -3151,8 +3150,8 @@
       "observed": "sha256:6630cd41b53b1624ee3854c5b44533104b5e74787c4a9370e821d8c2adf6a841",
       "http": {
         "status": 200,
-        "etag": "W/\"1794199868-0\"",
-        "last_modified": "Mon, 09 Nov 2026 04:51:08 GMT",
+        "etag": "W/\"1794737998-0\"",
+        "last_modified": "Sun, 15 Nov 2026 10:19:58 GMT",
         "hash": "sha256:6630cd41b53b1624ee3854c5b44533104b5e74787c4a9370e821d8c2adf6a841",
         "length": 29949
       },
@@ -3166,7 +3165,7 @@
         "us-scotus",
         "us-ca8"
       ],
-      "checked": "2026-11-09T13:51:51+00:00",
+      "checked": "2026-11-16T13:36:20+00:00",
       "baseline": null,
       "status": "error",
       "changed": false,
@@ -3182,7 +3181,7 @@
         "us-scotus",
         "us-ca8"
       ],
-      "checked": "2026-11-09T13:51:51+00:00",
+      "checked": "2026-11-16T13:36:20+00:00",
       "baseline": "0 candidates",
       "status": "skipped",
       "changed": false,
@@ -3196,7 +3195,7 @@
       "corpora": [
         "us-ca8"
       ],
-      "checked": "2026-11-09T13:51:51+00:00",
+      "checked": "2026-11-16T13:36:20+00:00",
       "baseline": null,
       "status": "error",
       "changed": false,
@@ -3211,7 +3210,7 @@
       "corpora": [
         "us-scotus"
       ],
-      "checked": "2026-11-09T13:51:51+00:00",
+      "checked": "2026-11-16T13:36:20+00:00",
       "baseline": null,
       "status": "blocked",
       "changed": false,
@@ -3226,7 +3225,7 @@
       "corpora": [
         "us-scotus"
       ],
-      "checked": "2026-11-09T13:51:51+00:00",
+      "checked": "2026-11-16T13:36:20+00:00",
       "baseline": null,
       "status": "error",
       "changed": false,
@@ -3241,7 +3240,7 @@
       "corpora": [
         "us-scotus"
       ],
-      "checked": "2026-11-09T13:51:51+00:00",
+      "checked": "2026-11-16T13:36:20+00:00",
       "baseline": null,
       "status": "blocked",
       "changed": false,
@@ -3256,7 +3255,7 @@
       "corpora": [
         "us-ca8"
       ],
-      "checked": "2026-11-09T13:51:51+00:00",
+      "checked": "2026-11-16T13:36:20+00:00",
       "baseline": null,
       "status": "error",
       "changed": false,
@@ -3271,7 +3270,7 @@
       "corpora": [
         "fr-cc"
       ],
-      "checked": "2026-11-09T13:51:51+00:00",
+      "checked": "2026-11-16T13:36:20+00:00",
       "baseline": "df37fb220cea125bdecae7a161fb4c22dff421d6",
       "status": "changed",
       "changed": true,
@@ -5324,7 +5323,7 @@
         "livre_ier/titre_xi/chapitre_ii/section_4/sous-section_6/article_471.md"
       ],
       "unmapped_articles_count": 2182,
-      "new_since_last_check": true
+      "new_since_last_check": false
     },
     {
       "id": "legi-code-de-procedure-civile",
@@ -5333,7 +5332,7 @@
       "corpora": [
         "fr-cpc"
       ],
-      "checked": "2026-11-09T13:51:51+00:00",
+      "checked": "2026-11-16T13:36:20+00:00",
       "baseline": "64a5dcbbf517c334b068f5820510519288f778b8",
       "status": "changed",
       "changed": true,
@@ -6229,7 +6228,7 @@
         "livre_ier/titre_vi/chapitre_ii/article_129-3.md"
       ],
       "unmapped_articles_count": 2266,
-      "new_since_last_check": true
+      "new_since_last_check": false
     },
     {
       "id": "legi-code-de-l-organisation-judiciaire",
@@ -6238,7 +6237,7 @@
       "corpora": [
         "fr-coj"
       ],
-      "checked": "2026-11-09T13:51:51+00:00",
+      "checked": "2026-11-16T13:36:20+00:00",
       "baseline": "523b0a4b3546812118a792fc9ad7d2da77fb75d3",
       "status": "changed",
       "changed": true,
@@ -6560,7 +6559,7 @@
       "corpora": [
         "fr-casf"
       ],
-      "checked": "2026-11-09T13:51:51+00:00",
+      "checked": "2026-11-16T13:36:20+00:00",
       "baseline": "9f64b63114005701371e012b32be532ab732b64e",
       "status": "changed",
       "changed": true,
@@ -6873,7 +6872,7 @@
         "partie_legislative/livre_ii/titre_ii/chapitre_ii/article_l222-4.md"
       ],
       "unmapped_articles_count": 5167,
-      "new_since_last_check": true
+      "new_since_last_check": false
     },
     {
       "id": "legi-code-de-la-sante-publique",
@@ -6882,7 +6881,7 @@
       "corpora": [
         "fr-csp"
       ],
-      "checked": "2026-11-09T13:51:51+00:00",
+      "checked": "2026-11-16T13:36:20+00:00",
       "baseline": "75eabdee9911578f1f4a205a1914c0d8a774f88c",
       "status": "changed",
       "changed": true,
@@ -7195,7 +7194,7 @@
         "partie_legislative/cinquieme_partie/livre_ier/titre_iii/chapitre_ii/article_l5132-5.md"
       ],
       "unmapped_articles_count": 22962,
-      "new_since_last_check": true
+      "new_since_last_check": false
     },
     {
       "id": "legi-code-penal",
@@ -7204,7 +7203,7 @@
       "corpora": [
         "fr-cp"
       ],
-      "checked": "2026-11-09T13:51:51+00:00",
+      "checked": "2026-11-16T13:36:20+00:00",
       "baseline": "dc4b088173f9939e97c53668900ac9af4758eb57",
       "status": "changed",
       "changed": true,
@@ -7653,7 +7652,7 @@
         "partie_legislative/livre_ii/titre_ii/chapitre_ii/section_7/article_222-65.md"
       ],
       "unmapped_articles_count": 1167,
-      "new_since_last_check": true
+      "new_since_last_check": false
     },
     {
       "id": "legi-code-de-procedure-penale",
@@ -7662,11 +7661,11 @@
       "corpora": [
         "fr-cpp"
       ],
-      "checked": "2026-11-09T13:51:51+00:00",
+      "checked": "2026-11-16T13:36:20+00:00",
       "baseline": "39ee3d4a8258737c644dcd7548c1b59194bc7b7b",
       "status": "changed",
       "changed": true,
-      "observed": "f45f78b0bc91b5f2764e8a540cb56345ebb332d3",
+      "observed": "318e5a5551d2916bed21042b525fc8df7b0b13cd",
       "files_changed": 9183,
       "affected_norms": [
         "fr-cpp-138",
@@ -8064,11 +8063,11 @@
       "corpora": [
         "fr-cgi"
       ],
-      "checked": "2026-11-09T13:51:51+00:00",
+      "checked": "2026-11-16T13:36:20+00:00",
       "baseline": "4b9e66d88df809b54d2ab7f61bcb4c7252a33f43",
       "status": "changed",
       "changed": true,
-      "observed": "0a063dca3eae4dc610465fdee750392c320d4f1d",
+      "observed": "81bb1f0eae08e851a907ca31e3fd20677243d1bd",
       "files_changed": 7374,
       "affected_norms": [
         "fr-cgi-1417",
@@ -8469,11 +8468,11 @@
       "corpora": [
         "fr-css"
       ],
-      "checked": "2026-11-09T13:51:51+00:00",
+      "checked": "2026-11-16T13:36:20+00:00",
       "baseline": "b18fd5980d767c2690807e45fcc8bda81f11a505",
       "status": "changed",
       "changed": true,
-      "observed": "fac22aeb1e7eb2816ec71be90cbd3618d4b514d9",
+      "observed": "0bb2fb31c88d794d5e59e9521a3836e6939203e3",
       "files_changed": 25687,
       "affected_norms": [],
       "new_decisions": [],
@@ -8791,7 +8790,7 @@
       "corpora": [
         "fr-ceseda"
       ],
-      "checked": "2026-11-09T13:51:51+00:00",
+      "checked": "2026-11-16T13:36:20+00:00",
       "baseline": "36981f1d83367359c14172328f07ad30959c2917",
       "status": "changed",
       "changed": true,
@@ -9113,7 +9112,7 @@
       "corpora": [
         "fr-cpce"
       ],
-      "checked": "2026-11-09T13:51:51+00:00",
+      "checked": "2026-11-16T13:36:20+00:00",
       "baseline": "bb94cf88f9f9bf7c66fdfe7c031cafa763d22aef",
       "status": "changed",
       "changed": true,
@@ -9335,7 +9334,7 @@
       "corpora": [
         "fr-const"
       ],
-      "checked": "2026-11-09T13:51:51+00:00",
+      "checked": "2026-11-16T13:36:20+00:00",
       "baseline": "696e96dfa26a913ed36d47e270c1d7fc4019a4ec",
       "status": "unchanged",
       "changed": false,
@@ -9349,7 +9348,7 @@
       "corpora": [
         "fr-textes"
       ],
-      "checked": "2026-11-09T13:51:51+00:00",
+      "checked": "2026-11-16T13:36:20+00:00",
       "baseline": "8680af59aca80eb45b2eb24ec0bcaf95304e170d",
       "status": "error",
       "changed": false,
